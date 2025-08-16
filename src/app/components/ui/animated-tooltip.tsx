@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+
 import {
   motion,
   useTransform,
@@ -8,6 +9,8 @@ import {
   useMotionValue,
   useSpring,
 } from "motion/react";
+
+import Image from "next/image";
 
 export const AnimatedTooltip = ({
   items,
